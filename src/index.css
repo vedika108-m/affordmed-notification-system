@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+.app {
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  color: #22344d;
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #555;
+  font-size: 20px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+select {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.card {
+  width: 420px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.new {
+  border-left: 8px solid #2196f3;
+}
+
+.viewed {
+  border-left: 8px solid gray;
+  opacity: 0.7;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.new-status {
+  background: #2196f3;
+  color: white;
+}
+
+.viewed-status {
+  background: gray;
+  color: white;
+}
+
+/* NAVIGATION BAR */
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 16px;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #22344d;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  background: #e3f2fd;
+  color: #1976d2;
+}
